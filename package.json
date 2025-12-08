@@ -12,12 +12,10 @@
   "dependencies": {
     "@dbos-inc/dbos-sdk": "^4.4.9",
     "@dbos-inc/otel": "^4.4.9",
-    "@vercel/functions": "^3.3.0",
-    "@vercel/sandbox": "^1.0.2",
-    "dotenv": "^17.2.3",
-    "next": "16.0.1",
-    "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "@vercel/functions": "^3.3.4",
+    "next": "^16.0.8",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
