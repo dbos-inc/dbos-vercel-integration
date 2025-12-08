@@ -23,7 +23,7 @@ async function exampleFunction() {
 DBOS.registerWorkflow(exampleFunction, {
   name: 'exampleWorkflow',
 });
-new WorkflowQueue('exampleQueue');
+const queue = new WorkflowQueue('exampleQueue');
 
 // Configure and launch DBOS. It will automatically dequeue and execute workflows.
 DBOS.setConfig({
@@ -43,7 +43,7 @@ async function waitForQueuedWorkflowsToComplete(timeoutMs: number): Promise<void
     if (Date.now() - startTime >= timeoutMs) {
       throw new Error(`Timeout reached after ${timeoutMs}ms - queued workflows still exist`);
     }
-    const queuedWorkflows = await DBOS.listQueuedWorkflows({});
+    const queuedWorkflows = await DBOS.listQueuedWorkflows({queueName: queue.name});
     if (queuedWorkflows.length === 0) {
       console.log('All queued workflows completed');
       return;
