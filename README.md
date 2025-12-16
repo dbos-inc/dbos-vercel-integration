@@ -13,4 +13,6 @@ Note that the cron schedule is set to once a day because of free tier limitation
 
 ## How to Run
 
-Import this repository as a Vercel project and connect it to a Supabase database. It should just work!
+Deploy the app and its Supabase integration in one click:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdbos-inc%2Fdbos-vercel-integration&demo-title=dbos.dev&demo-description=A%20free%20and%20open-source%20template%20for%20running%20durable%20background%20jobs%20on%20Vercel&demo-url=https%3A%2F%2Fdbos.dev&demo-image=https%3A%2F%2Fdbos-blog-posts.s3.us-west-1.amazonaws.com%2Flogos%2Fwhite_logotype_square%252Bblack_bg_h500px.png&products=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22supabase%22%2C%22productSlug%22%3A%22supabase%22%2C%22protocol%22%3A%22storage%22%7D%5D)
