@@ -1,4 +1,4 @@
-This is a reference showing how to run durable background tasks on Vercel using DBOS.
+This is a reference showing how to run durable background tasks on Vercel using DBOS. To learn more, check out the [integration guide](https://docs.dbos.dev/integrations/vercel).
 
 ## How it Works
 
